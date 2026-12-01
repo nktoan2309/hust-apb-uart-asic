@@ -108,6 +108,14 @@ Testbench kiểm tra reset, đọc và ghi thanh ghi qua SPI, xử lý lệnh kh
 3. **Physical Design.** Workflow Tiny Tapeout thực hiện Synthesis, Floorplanning, Placement, Clock Tree Synthesis (CTS), Routing, Timing Repair và trích xuất ký sinh cho wrapper. [Workflow GDS #3](https://github.com/nktoan2309/hust-apb-uart-g7/actions/runs/46039405039) · [GDS sau routing](<G7 Result/GDS_3/runs/wokwi/final/gds/tt_um_hust_apb_uart.gds>)
 4. **Kiểm chứng sau routing.** Lượt `core_min0` cung cấp netlist và SDF để chạy hồi quy APB trên lõi. GDS #3 cung cấp artifact cho Gate-Level Simulation (GLS) của wrapper, STA sau routing, thí nghiệm E8 và Physical Sign-off. [Tổng hợp GLS lõi](build/sim/gls-core/summary_min0.csv) · [Chẩn đoán GLS wrapper tại FF](build/sim/gls-wrapper/diagnostic-ff/ff-transcript.log) · [E8](build/sta/e8-sensitivity/summary.md) · [Sign-off G9](<G7 Result/summary.md#g9--physical-sign-off>)
 
+## Xem layout ASIC (2D / 3D)
+
+Hai viewer tải cùng bản OASIS của `tt_um_hust_apb_uart` trên Sky130A. Bản này được xuất bản từ commit `f2e74e0`. [Job viewer của GDS #3](https://github.com/nktoan2309/hust-apb-uart-g7/actions/runs/46039405039/job/140645194110)
+
+- [2D tương tác trên Tiny Tapeout Explorer](https://gds-explorer.tinytapeout.com/viewer?file=https%3A%2F%2Fnktoan2309.github.io%2Fhust-apb-uart-g7%2Ftinytapeout.oas&pdk=sky130A) · [Ảnh 2D trên GitHub Pages](https://nktoan2309.github.io/hust-apb-uart-g7/gds_render.png)
+- [Mô hình 3D trên Tiny Tapeout GDS Viewer](https://gds-viewer.tinytapeout.com/?model=https%3A%2F%2Fnktoan2309.github.io%2Fhust-apb-uart-g7%2Ftinytapeout.oas&pdk=sky130A)
+- File GDSII chính thức có cùng SHA-256 ở cả hai địa chỉ. [GDSII trong repository](<G7 Result/GDS_3/runs/wokwi/final/gds/tt_um_hust_apb_uart.gds>) · [Tải GDSII từ GitHub Pages](https://nktoan2309.github.io/hust-apb-uart-g7/tinytapeout.gds)
+
 ![Ảnh render layout của APB4-UART Tiny Tapeout wrapper từ GDS #3](<G7 Result/GDS_3/runs/wokwi/final/render/tt_um_hust_apb_uart.png>)
 
 ## Kết quả
